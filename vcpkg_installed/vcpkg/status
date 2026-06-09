@@ -1,0 +1,18 @@
+Package: msmpi
+Version: 10.1.12498.52
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 60c1e0e017a5d09b7dec60348578a3ef134bc2292d05b216107286639946a886
+Description: Microsoft MPI (MS-MPI) is a Microsoft implementation of the Message Passing Interface standard for developing and running parallel applications on the Windows platform.
+Status: install ok installed
+
+Package: mpi
+Version: 1
+Port-Version: 6
+Depends: msmpi
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 500aa50fc978c1d47db3d069864430b72855b8f66cb1fbf2ee1c7f06ca76621d
+Description: Message Passing Interface (MPI) is a standardized and portable message-passing standard designed by a group of researchers from academia and industry to function on a wide variety of parallel computing architectures. The standard defines the syntax and semantics of a core of library routines useful to a wide range of users writing portable message-passing programs in C, C++, and Fortran. There are several well-tested and efficient implementations of MPI, many of which are open-source or in the public domain.
+Status: install ok installed
+

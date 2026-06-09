@@ -1,0 +1,6 @@
+x64-windows/
+x64-windows/share/
+x64-windows/share/mpi/
+x64-windows/share/mpi/vcpkg-cmake-wrapper.cmake
+x64-windows/share/mpi/vcpkg.spdx.json
+x64-windows/share/mpi/vcpkg_abi_info.txt
